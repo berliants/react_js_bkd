@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router";
 import api from "../api/axios";
 
-const Home = () => {
+const Home = (props) => {
   const [namaa, setNamaa] = useState('');
   const [email, setEmail] = useState('');
   
@@ -20,7 +20,7 @@ const Home = () => {
   
   const isLogin = true;
 
-  const Umurr = ({umur}) => umur
+  // const Umurr = ({umur}) => umur
   
   useEffect(() => {
     setNamaa('anton');
@@ -45,7 +45,7 @@ const Home = () => {
 
       <p>Nama : {namaa}</p>
       <p>Email: {email}</p>
-      <Umurr />
+      <p>{props.umur}</p>
 
     </>
 
